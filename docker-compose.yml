@@ -1,0 +1,23 @@
+services:
+  bot:
+    build: .
+    image: sol-wallet-bot:latest
+    container_name: sol-wallet-bot
+    restart: unless-stopped
+    environment:
+      PYTHONUNBUFFERED: "1"
+      PYTHONDONTWRITEBYTECODE: "1"
+      HOME: /app
+    volumes:
+      - ./data:/app/.local/share/opencode/drop/data
+    networks:
+      - edge
+    logging:
+      driver: json-file
+      options:
+        max-size: "5m"
+        max-file: "3"
+
+networks:
+  edge:
+    external: true

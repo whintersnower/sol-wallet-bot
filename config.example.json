@@ -1,0 +1,10 @@
+{
+  "bot_token": "PASTE_TELEGRAM_BOT_TOKEN",
+  "wallet": "PASTE_SOLANA_WALLET_ADDRESS",
+  "rpc_url": "https://mainnet.helius-rpc.com/?api-key=PASTE_HELIUS_KEY",
+  "poll_interval_sec": 10,
+  "rate_cache_sec": 300,
+  "token_filter": [],
+  "chats": [],
+  "min_usd_notify": 0.01
+}
